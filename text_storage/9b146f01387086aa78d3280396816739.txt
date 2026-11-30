@@ -16,9 +16,9 @@ All
 Category
 Location
 Senior Software Engineer
-Tel Aviv
-Senior Software Engineer
 Singapore
+Senior Software Engineer
+Tel Aviv
 Senior Software Engineer, C++ (Algo)
 Chicago
 Senior Software Engineer, Cumberland/Options Data
@@ -54,37 +54,35 @@ Chicago
 Senior Software Engineer, Unified Platform - Trade Management and Trade & Order Processing
 London
 Software Developer
-London
-Software Developer
 Montréal
+Software Developer
+London
 Software Developer - DevOps
 Montréal
 Software Developer Intern
-Amsterdam
-Software Developer Intern
 London
+Software Developer Intern
+Amsterdam
 Software Engineer (Commodities Data Team)
 London
 Software Engineer - Cumberland/FICCO Front Office Systems
 Greenwich
 Software Engineer - Cumberland/Options Front Office Systems
-Chicago
-Software Engineer - Cumberland/Options Front Office Systems
 London
+Software Engineer - Cumberland/Options Front Office Systems
+Chicago
 Software Engineer - Cumberland/Options Front Office Systems
 New York City
 Software Engineer, Research – Cumberland Systematic
-London
-Software Engineer, Research – Cumberland Systematic
 Chicago
+Software Engineer, Research – Cumberland Systematic
+London
 Software Engineer - Research Technology
 Singapore
 Software Engineer, Trading – Cumberland Systematic
 London
 Software Engineer - Trading Operations
 Chicago
-Software Engineer - Unified Platform - Business Experience
-London
 Who we are
 Work at DRW
 Access Our Liquidity
