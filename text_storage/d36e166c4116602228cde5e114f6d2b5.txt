@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-82 Items
+85 Items
 Save this search
 Sort by
 Relevance
@@ -42,30 +42,6 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Research Scientist Intern, PyTorch On-Device (PhD)
-Menlo Park, CA
-Artificial Intelligence
-Research
-Data Engineer Intern, Product Analytics (Summer 2027)
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Data & Analytics
-Internship - Engineering, Tech & Design
-Data Engineering
-Research Scientist Intern, MSL Agents (PhD)
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Product Security Engineer, Intern (Summer 2027)
-Menlo Park, CA
-⋅
-New York, NY
-Security
-Internship - Engineering, Tech & Design
-Technical Security
 Software Engineering Intern
 Bellevue, WA
 ⋅
@@ -76,42 +52,92 @@ Seattle, WA
 New York, NY
 Internship - Engineering, Tech & Design
 Engineering
-Software Engineer Intern, Machine Learning (PhD)
-Singapore
-Internship - PhD
-Software Engineering
-Engineering
-Machine Learning
-Data Scientist Intern, Product Analytics (Summer 2027)
-Menlo Park, CA
-⋅
-New York, NY
-Data & Analytics
-Internship - Engineering, Tech & Design
-Analytics
-Data Science
-Software Engineer Intern, Systems and Infrastructure (PhD)
+Technical Program Manager Intern, Reality Labs — 2027
 Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Redmond, WA
 ⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-+2 more
-Internship - PhD
+New York, NY
+AR/VR
+University Grad - Engineering, Tech & Design
+Technical Program Management
+Program Management
+Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Research Scientist Intern, Audio AI (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+University Grad - PhD & Postdoc
+AI Research
+Research
 Engineering
-Research Scientist Intern, Generative Recommendation (PhD)
-Singapore
+Machine Learning
+Research Scientist Intern, AI Core Machine Learning (PhD)
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
 AI Research
+Artificial Intelligence
+Internship - PhD
 Research
-Research Intern - Self-Improving Agentic Systems and AI Research Agents
-London, UK
+Machine Learning
+Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Infrastructure
 AI Research
+Artificial Intelligence
+Infrastructure
+Internship - PhD
 Research
+Software Engineering
+University Grad - PhD & Postdoc
+Engineering
+Research Scientist Intern, Ads Recommendations (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Research
+Machine Learning
+Research Scientist Intern, AI Research - Speech & Audio (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+Artificial Intelligence
+AI Research
+Generative AI
+Internship - PhD
+Research
+Engineering
+Research Scientist Intern, AI Core Machine Learning (PhD)
+New York, NY
+AI Research
+Internship - PhD
+Research
+Software Engineer Intern, Machine Learning (PhD)
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+Software Engineering
+Engineering
 Page 1 of 9
 Job Search
 Technology Teams
