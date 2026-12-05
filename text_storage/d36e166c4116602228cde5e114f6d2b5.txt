@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-83 Items
+82 Items
 Save this search
 Sort by
 Relevance
@@ -42,6 +42,16 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Product Design Intern, Human Interface
+Seattle, WA
+⋅
+Burlingame, CA
+AR/VR
+Design & User Experience
+Facebook Reality Labs
+Internship - Engineering, Tech & Design
+3D Product Design
+Design
 Research Scientist Intern, Integrity (Trust and Safety) AI (PhD)
 Bellevue, WA
 ⋅
@@ -135,15 +145,6 @@ Menlo Park, CA
 New York, NY
 AI Research
 Artificial Intelligence
-Research Scientist Intern, Audio AI (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-University Grad - PhD & Postdoc
-AI Research
-Research
-Engineering
-Machine Learning
 Page 1 of 9
 Job Search
 Technology Teams
