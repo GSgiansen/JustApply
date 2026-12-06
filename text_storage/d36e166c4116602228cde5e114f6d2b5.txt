@@ -42,38 +42,41 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Product Design Intern, Human Interface
-Seattle, WA
-⋅
-Burlingame, CA
-AR/VR
-Design & User Experience
-Facebook Reality Labs
-Internship - Engineering, Tech & Design
-3D Product Design
-Design
-Research Scientist Intern, Integrity (Trust and Safety) AI (PhD)
+Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
 Bellevue, WA
 ⋅
 Menlo Park, CA
-⋅
-Seattle, WA
-AI Research
-Internship - PhD
-Research
-Research Scientist Intern, Feed Recommendations (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-AI Infrastructure
 AI Research
 Artificial Intelligence
-Infrastructure
-Internship - PhD
 Research
-Software Engineering
+Machine Learning
+Research Scientist Intern, MSL Agents (PhD)
+Menlo Park, CA
+AI Research
+Artificial Intelligence
+Research Scientist Intern, AI & System Co-Design (PhD)
+Menlo Park, CA
+AI Research
+AI Infrastructure
+Artificial Intelligence
+Research
+Internship - PhD
+Research Scientist Intern, AI Alignment
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Boston, MA
+⋅
+New York, NY
+⋅
++1 more
+AI Research
 University Grad - PhD & Postdoc
-Engineering
+Artificial Intelligence
+Research
 Software Engineering Intern
 Bellevue, WA
 ⋅
@@ -84,36 +87,16 @@ Seattle, WA
 New York, NY
 Internship - Engineering, Tech & Design
 Engineering
-Research Scientist Intern, Ranking & Recommendations (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-AI Infrastructure
-AI Research
-Generative AI
-Artificial Intelligence
-Machine Learning
-Research
-Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
-Redmond, WA
-⋅
-Menlo Park, CA
+Product Design Intern, Human Interface
+Seattle, WA
 ⋅
 Burlingame, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
-Data Scientist Intern, Product Analytics (Summer 2027)
-Menlo Park, CA
-⋅
-New York, NY
-Data & Analytics
+AR/VR
+Design & User Experience
+Facebook Reality Labs
 Internship - Engineering, Tech & Design
-Analytics
-Data Science
+3D Product Design
+Design
 Research Scientist Intern, Video Recommendations (PhD)
 Bellevue, WA
 ⋅
@@ -127,6 +110,15 @@ Research
 Software Engineering
 University Grad - PhD & Postdoc
 Engineering
+Data Engineer Intern, Product Analytics (Summer 2027)
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Data & Analytics
+Internship - Engineering, Tech & Design
+Data Engineering
 Technical Program Manager Intern, Reality Labs — 2027
 Sunnyvale, CA
 ⋅
@@ -139,12 +131,16 @@ AR/VR
 University Grad - Engineering, Tech & Design
 Technical Program Management
 Program Management
-Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)
+Research Scientist Intern, AI Research - Speech & Audio (PhD)
 Menlo Park, CA
 ⋅
 New York, NY
-AI Research
 Artificial Intelligence
+AI Research
+Generative AI
+Internship - PhD
+Research
+Engineering
 Page 1 of 9
 Job Search
 Technology Teams
