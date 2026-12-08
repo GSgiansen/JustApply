@@ -24,11 +24,11 @@ Tel Aviv
 Senior Software Engineer, C++ (Algo)
 Chicago
 Senior Software Engineer, Cumberland/Options Data
+New York City
+Senior Software Engineer, Cumberland/Options Data
 London
 Senior Software Engineer, Cumberland/Options Data
 Chicago
-Senior Software Engineer, Cumberland/Options Data
-New York City
 Senior Software Engineer - DeFi
 Chicago
 Senior Software Engineer - FICC Options Execution (Crypto)
@@ -58,27 +58,29 @@ Chicago
 Senior Software Engineer, Unified Platform - Trade Management and Trade & Order Processing
 London
 Software Developer
-Montréal
-Software Developer
 London
+Software Developer
+Montréal
 Software Developer - DevOps
 Montréal
 Software Developer - Global Delta1
 London
 Software Developer Intern
-London
-Software Developer Intern
 Amsterdam
+Software Developer Intern
+London
+Software Engineer (Commodities Data Engineering)
+Singapore
 Software Engineer (Commodities Data Team)
 London
 Software Engineer - Cumberland/FICCO Front Office Systems
 Greenwich
 Software Engineer - Cumberland/Options Front Office Systems
-Chicago
-Software Engineer - Cumberland/Options Front Office Systems
 New York City
 Software Engineer - Cumberland/Options Front Office Systems
 London
+Software Engineer - Cumberland/Options Front Office Systems
+Chicago
 Software Engineer, Research – Cumberland Systematic
 London
 Software Engineer, Research – Cumberland Systematic
