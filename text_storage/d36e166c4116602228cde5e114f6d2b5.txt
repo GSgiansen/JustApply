@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-83 Items
+82 Items
 Save this search
 Sort by
 Relevance
@@ -42,72 +42,25 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Strategic Sourcing Manager, Intern
-Menlo Park, CA
-AR/VR
-Internship - Engineering, Tech & Design
-Program Management
-Research Scientist Intern, Photorealistic Telepresence (PhD)
-Zurich, Switzerland
-⋅
-London, UK
-AI Infrastructure
-AI Research
-AR/VR
-Artificial Intelligence
-Computer Vision
-Research
-Research Scientist Intern, Video Intelligence for GenAI/Computer Vision (Phd)
+Software Engineering Intern
 Bellevue, WA
 ⋅
-Menlo Park, CA
-Artificial Intelligence
-AI Research
-Internship - PhD
-Research
-Engineering
-Embodied AI Intern, Advanced Manufacturing (Reality Labs)
-Seattle, WA
-University Grad - Engineering, Tech & Design
-Artificial Intelligence
-Data Engineer Intern, Product Analytics (Summer 2027)
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
 New York, NY
-Data & Analytics
 Internship - Engineering, Tech & Design
-Data Engineering
-Research Scientist Intern, AI Core Machine Learning (PhD)
+Engineering
+Research Scientist Intern, Foundation Model Optimization (PhD)
 Sunnyvale, CA
 ⋅
 Menlo Park, CA
-AI Research
-Artificial Intelligence
-Internship - PhD
-Research
-Machine Learning
-Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
-Bellevue, WA
 ⋅
-Menlo Park, CA
+Burlingame, CA
 AI Research
 Artificial Intelligence
-Research
-Machine Learning
-Research Scientist Intern, MSL Agents (PhD)
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Research Scientist Intern, AI & System Co-Design (PhD)
-Menlo Park, CA
-AI Research
-AI Infrastructure
-Artificial Intelligence
-Research
-Internship - PhD
-Research Scientist Intern, AI Alignment
+Research Scientist Intern, FAIR - Multimodal Foundations (PhD)
 Bellevue, WA
 ⋅
 Menlo Park, CA
@@ -119,10 +72,76 @@ Boston, MA
 New York, NY
 ⋅
 +1 more
-AI Research
 University Grad - PhD & Postdoc
+Research
+Research Scientist Intern PhD, PAR Safety Evals and Red Teaming
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+Internship - PhD
+Research
+AI Research Scientist Intern, Neural Interfaces(PhD)
+Burlingame, CA
+⋅
+New York, NY
+⋅
+Seattle, WA
+AI Research
+Artificial Intelligence
+Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Burlingame, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Technical Program Manager Intern, Reality Labs — 2027
+Sunnyvale, CA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+AR/VR
+University Grad - Engineering, Tech & Design
+Technical Program Management
+Program Management
+Research Scientist Intern, AI & System Co-Design (PhD)
+Menlo Park, CA
+AI Research
+AI Infrastructure
 Artificial Intelligence
 Research
+Internship - PhD
+Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+AI Infrastructure
+AI Research
+Artificial Intelligence
+Infrastructure
+Internship - PhD
+Research
+Software Engineering
+University Grad - PhD & Postdoc
+Engineering
+Research Scientist Intern, Search (PhD)
+Menlo Park, CA
+AI Research
+Artificial Intelligence
+Internship - PhD
+Research
+University Grad - PhD & Postdoc
+Engineering
 Page 1 of 9
 Job Search
 Technology Teams
