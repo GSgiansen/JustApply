@@ -42,6 +42,14 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Burlingame, CA
+AI Research
+Artificial Intelligence
 Software Engineering Intern
 Bellevue, WA
 ⋅
@@ -112,6 +120,15 @@ AR/VR
 University Grad - Engineering, Tech & Design
 Technical Program Management
 Program Management
+Software Engineer Intern, Systems and Infrastructure (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+Software Engineering
+Internship - Engineering, Tech & Design
+Internship - PhD
+Research
+Engineering
 Research Scientist Intern, AI & System Co-Design (PhD)
 Menlo Park, CA
 AI Research
@@ -119,29 +136,6 @@ AI Infrastructure
 Artificial Intelligence
 Research
 Internship - PhD
-Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-AI Infrastructure
-AI Research
-Artificial Intelligence
-Infrastructure
-Internship - PhD
-Research
-Software Engineering
-University Grad - PhD & Postdoc
-Engineering
-Research Scientist Intern, Search (PhD)
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Internship - PhD
-Research
-University Grad - PhD & Postdoc
-Engineering
 Page 1 of 9
 Job Search
 Technology Teams
