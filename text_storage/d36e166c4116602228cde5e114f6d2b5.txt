@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-82 Items
+81 Items
 Save this search
 Sort by
 Relevance
@@ -42,14 +42,12 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Burlingame, CA
+Research Scientist Intern, AI Core Machine Learning (PhD)
+London, UK
 AI Research
 Artificial Intelligence
+Research
+Machine Learning
 Software Engineering Intern
 Bellevue, WA
 ⋅
@@ -60,15 +58,23 @@ Seattle, WA
 New York, NY
 Internship - Engineering, Tech & Design
 Engineering
-Research Scientist Intern, Foundation Model Optimization (PhD)
-Sunnyvale, CA
-⋅
+Research Scientist Intern, Search (PhD)
 Menlo Park, CA
-⋅
-Burlingame, CA
 AI Research
 Artificial Intelligence
-Research Scientist Intern, FAIR - Multimodal Foundations (PhD)
+Internship - PhD
+Research
+University Grad - PhD & Postdoc
+Engineering
+Data Scientist Intern, Product Analytics (Summer 2027)
+Menlo Park, CA
+⋅
+New York, NY
+Data & Analytics
+Internship - Engineering, Tech & Design
+Analytics
+Data Science
+Research Scientist Intern, AI Alignment
 Bellevue, WA
 ⋅
 Menlo Park, CA
@@ -80,46 +86,40 @@ Boston, MA
 New York, NY
 ⋅
 +1 more
+AI Research
 University Grad - PhD & Postdoc
+Artificial Intelligence
 Research
-Research Scientist Intern PhD, PAR Safety Evals and Red Teaming
+Software Engineer Intern, Machine Learning (PhD)
+Sunnyvale, CA
+⋅
 Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
-New York, NY
-Internship - PhD
-Research
-AI Research Scientist Intern, Neural Interfaces(PhD)
-Burlingame, CA
-⋅
-New York, NY
-⋅
 Seattle, WA
-AI Research
-Artificial Intelligence
-Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
+⋅
+New York, NY
+Software Engineering
+Engineering
+Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
 Redmond, WA
 ⋅
 Menlo Park, CA
 ⋅
 Burlingame, CA
-⋅
-New York, NY
 AI Research
 Artificial Intelligence
-Technical Program Manager Intern, Reality Labs — 2027
-Sunnyvale, CA
+Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)
+Redmond, WA
 ⋅
-Menlo Park, CA
-⋅
-Seattle, WA
+Burlingame, CA
 ⋅
 New York, NY
-AR/VR
-University Grad - Engineering, Tech & Design
-Technical Program Management
-Program Management
+Research
+Internship - PhD
+Computer Vision
+Machine Learning
 Software Engineer Intern, Systems and Infrastructure (PhD)
 Bellevue, WA
 ⋅
