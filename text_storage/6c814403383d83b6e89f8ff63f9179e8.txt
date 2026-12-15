@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-4
+2
 jobs matched
 Clear filters
 What do you want to do?
@@ -144,7 +144,7 @@ English
 English
 Français (Canada)
 Jobs search results
-4
+2
 jobs matched
 filter_list
 Student Researcher, 2027
@@ -172,46 +172,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineering PhD Intern, 2027
-corporate_fare
-Google
-place
-London, UK
-bar_chart
-Intern & Apprentice
-Google |
-London, UK
-Minimum qualifications
-Currently enrolled in a PhD degree in Computer Science or a related technical field in the EMEA region, and in your penultimate/final year of education.
-Experience working with data structures and algorithms during coursework/projects, research, internships, or practical experience in school or work (e.g., open-source coding).
-Experience with one or more general purpose programming languages (e.g., Java, C/C++, Python, JavaScript, Go, etc.).
-Learn more
-share
-Share Software Engineering PhD Intern, 2027
-link
-Copy link
-email
-Email a friend
-Data Science PhD Intern, 2027
-corporate_fare
-Google
-place
-London, UK
-bar_chart
-Intern & Apprentice
-Google |
-London, UK
-Minimum qualifications
-Currently enrolled in a PhD program in Statistics, Biostatistics, Computer Science, Mathematics, Operations Research, or a related technical field involving experimental design and quantitative analysis of experimental data, and in your penultimate year of study.
-Experience working with datasets using Python, R, SAS, MATLAB, or other statistical software.
-Experience with methods of statistical data analysis (e.g., linear models, hypothesis testing, multi-level models, Bayesian methods, etc.).
-Learn more
-share
-Share Data Science PhD Intern, 2027
-link
-Copy link
-email
-Email a friend
 Account Executive, MBA Intern, 2027
 corporate_fare
 Google
@@ -232,8 +192,8 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 4 of 4 rows
-1‑4 of 4
+Showing 1 to 2 of 2 rows
+1‑2 of 2
 Follow Life at Google on
 More about us
 About us
