@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-81 Items
+80 Items
 Save this search
 Sort by
 Relevance
@@ -42,48 +42,23 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)
-Menlo Park, CA
-Generative AI
-Internship - PhD
-Research
-Software Engineering Intern
-Bellevue, WA
+Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
+Redmond, WA
 ⋅
 Menlo Park, CA
 ⋅
-Seattle, WA
-⋅
-New York, NY
-Internship - Engineering, Tech & Design
-Engineering
-Research Scientist Intern, Ranking & Recommendations (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-AI Infrastructure
+Burlingame, CA
 AI Research
-Generative AI
 Artificial Intelligence
-Machine Learning
-Research
-Data Scientist Intern, Product Analytics (Summer 2027)
-Menlo Park, CA
+Software Engineer Intern, Systems and Infrastructure (PhD)
+Bellevue, WA
 ⋅
-New York, NY
-Data & Analytics
-Internship - Engineering, Tech & Design
-Analytics
-Data Science
-Data Scientist Intern, Product Analytics (PhD) (Summer 2027)
 Menlo Park, CA
-Data & Analytics
+Software Engineering
 Internship - Engineering, Tech & Design
 Internship - PhD
-Data Science
-Analytics
+Research
+Engineering
 Software Engineer Intern, Machine Learning (PhD)
 Sunnyvale, CA
 ⋅
@@ -96,51 +71,65 @@ Seattle, WA
 New York, NY
 Software Engineering
 Engineering
-Research Scientist Intern, AI Research - Speech & Audio (PhD)
-Menlo Park, CA
-⋅
-New York, NY
-Artificial Intelligence
-AI Research
-Generative AI
-Internship - PhD
-Research
-Engineering
-Research Scientist Intern, PhD — Meta Superintelligence Labs
-Menlo Park, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
-University Grad - PhD & Postdoc
-Research
-Engineering
-Research Scientist Intern, Video Intelligence for GenAI/Computer Vision (Phd)
-Bellevue, WA
-⋅
-Menlo Park, CA
-Artificial Intelligence
-AI Research
-Internship - PhD
-Research
-Engineering
-Research Scientist Intern, AI Alignment
+Software Engineering Intern
 Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-Boston, MA
+New York, NY
+Internship - Engineering, Tech & Design
+Engineering
+Data Scientist Intern, Product Analytics (Summer 2027)
+Menlo Park, CA
 ⋅
 New York, NY
-⋅
-+1 more
+Data & Analytics
+Internship - Engineering, Tech & Design
+Analytics
+Data Science
+Research Scientist Intern, AI & System Co-Design (PhD)
+Menlo Park, CA
 AI Research
-University Grad - PhD & Postdoc
+AI Infrastructure
 Artificial Intelligence
 Research
-Page 1 of 9
+Internship - PhD
+Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+AI Research
+Artificial Intelligence
+Research
+Machine Learning
+Research Scientist Intern, Feed Recommendations (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+AI Infrastructure
+AI Research
+Artificial Intelligence
+Infrastructure
+Internship - PhD
+Research
+Software Engineering
+University Grad - PhD & Postdoc
+Engineering
+Research Scientist Intern, Meta Recommendation Systems - Core ML (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+AI Research
+Research
+Research Intern - Self-Improving Agentic Systems and AI Research Agents
+London, UK
+AI Research
+Research
+Page 1 of 8
 Job Search
 Technology Teams
 Technology Teams

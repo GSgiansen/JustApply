@@ -29,6 +29,15 @@ South San Francisco HQ
 Data Analyst, Intern
 University
 Toronto
+Finance & Strategy Analyst Rotational Program
+Finance & Strategy
+South San Francisco HQ
+Finance & Strategy Intern
+Finance & Strategy
+New York
+Finance & Strategy Intern
+Finance & Strategy
+South San Francisco HQ
 Financial Data Analyst Intern, Technical Operations
 Payments
 Singapore
@@ -68,15 +77,6 @@ Seattle
 PhD Data Scientist, Intern
 University
 South San Francisco HQ
-PhD Machine Learning Engineer, Intern
-University
-Toronto
-PhD Machine Learning Engineer, Intern
-University
-New York
-PhD Machine Learning Engineer, Intern
-University
-Seattle
 1
 2
 3
@@ -168,6 +168,7 @@ Customer stories
 Blog
 Community
 Sessions annual conference
+Post-quantum cryptography
 Privacy and terms
 Prohibited and restricted businesses
 Licenses

@@ -80,6 +80,7 @@ Team
 All Teams
 Trading & Sales
 Technology
+People
 Location
 All Locations
 Kraków
@@ -110,6 +111,11 @@ View Details
 Software Engineer, Trading Infrastructure & Projects
 Kraków
 Keep market data flowing, deployments seamless, and trading systems resilient when every millisecond counts.
+View Details
+People
+Recruiter
+Singapore
+Exceptional people can add value at any time.
 View Details
 Loading...
 Jobs not found

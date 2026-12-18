@@ -18,19 +18,19 @@ Location
 Python Software Engineer, Trading Platform
 London
 Senior Software Engineer
-Tel Aviv
-Senior Software Engineer
 Singapore
-Senior Software Engineer - AI Platforms
-Montréal
+Senior Software Engineer
+Tel Aviv
 Senior Software Engineer - AI Platforms
 Chicago
+Senior Software Engineer - AI Platforms
+Montréal
 Senior Software Engineer, C++ (Algo)
 Chicago
 Senior Software Engineer, Cumberland/Options Data
-London
-Senior Software Engineer, Cumberland/Options Data
 Chicago
+Senior Software Engineer, Cumberland/Options Data
+London
 Senior Software Engineer, Cumberland/Options Data
 New York City
 Senior Software Engineer - FICC Options Execution (Crypto)
