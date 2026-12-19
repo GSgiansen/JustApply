@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-80 Items
+77 Items
 Save this search
 Sort by
 Relevance
@@ -42,6 +42,14 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)
+London, UK
+AI Infrastructure
+AI Research
+Artificial Intelligence
+Infrastructure
+Research
+Internship - PhD
 Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
 Redmond, WA
 ⋅
@@ -123,10 +131,6 @@ Bellevue, WA
 Menlo Park, CA
 ⋅
 Seattle, WA
-AI Research
-Research
-Research Intern - Self-Improving Agentic Systems and AI Research Agents
-London, UK
 AI Research
 Research
 Page 1 of 8

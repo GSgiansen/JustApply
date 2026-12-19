@@ -1,21 +1,57 @@
 # Latest Scraper Results
 
-## 2026-12-18 09:02:10
+## 2026-12-19 08:50:42
 
 ### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)
 
 **Line changes detected!**
 
 ```diff
-+ Finance & Strategy x3
-+ Finance & Strategy Analyst Rotational Program
-+ Finance & Strategy Intern x2
-- PhD Machine Learning Engineer, Intern x3
-+ Post-quantum cryptography
+- 1 of 3
++ 1 of 62
+- 3 of 3
++ 4
++ 5
++ 6
++ 62
++ 62 of 62
++ AI Engineer x6
++ AI Solutions Program Manager, Finance x3
++ AI Transformation Lead, Marketing x7
++ Account Executive (Commercial Grower, Japan)
++ Account Executive (SMB Grower, Japan )
++ Account Executive - LATAM (Hunter)
++ Account Executive - Nordics (Hunter)
++ Atlanta
++ Chicago x2
++ Controllership x3
+- Data Analyst, Intern x4
+- Finance & Strategy x3
+- Finance & Strategy Analyst Rotational Program
+- Finance & Strategy Intern x2
+- Financial Data Analyst Intern, Technical Operations
+- High School Internship, Software Engineering (Summer 2027) x2
+- Integration Reliability Engineer, Technical Operations
++ Marketing x7
+- Master's Machine Learning Engineer, Intern x4
+- New York
+- Operations
+- Operations Associate, New Grad (Mexico)
+- Payments x2
+- PhD Data Scientist, Intern x4
++ Remote in Canada
++ Remote in United States
++ Sales x4
 - Seattle
-+ South San Francisco HQ x2
+- Singapore x2
++ Solutions Architect x6
+- South San Francisco HQ x3
++ Stockholm
++ Tokyo x2
 - Toronto
-- University x3
+- University x14
++ Vault
++ …
 ```
 
 ---
@@ -24,45 +60,14 @@
 **Line changes detected!**
 
 ```diff
-- +1 more
-+ 80 Items
-- 81 Items
++ 77 Items
+- 80 Items
 + AI Infrastructure
-+ AI Research
-- Analytics
-- Artificial Intelligence
-+ Bellevue, WA
-- Boston, MA
-+ Burlingame, CA
-- Data & Analytics
-- Data Science
-- Data Scientist Intern, Product Analytics (PhD) (Summer 2027)
-- Engineering
-- Generative AI x3
++ Artificial Intelligence
 + Infrastructure
-- Internship - PhD
-+ London, UK
-- Menlo Park, CA
-- New York, NY x4
-+ Page 1 of 8
-- Page 1 of 9
-+ Redmond, WA
-+ Research Intern - Self-Improving Agentic Systems and AI Research Agents
-+ Research Scientist Intern, AI & System Co-Design (PhD)
-- Research Scientist Intern, AI Alignment
-- Research Scientist Intern, AI Research - Speech & Audio (PhD)
-+ Research Scientist Intern, Feed Recommendations (PhD)
-+ Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
-+ Research Scientist Intern, Meta Recommendation Systems - Core ML (PhD)
-- Research Scientist Intern, PhD — Meta Superintelligence Labs
-- Research Scientist Intern, Ranking & Recommendations (PhD)
-- Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)
-+ Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
-- Research Scientist Intern, Video Intelligence for GenAI/Computer Vision (Phd)
-+ Software Engineer Intern, Systems and Infrastructure (PhD)
-+ Software Engineering x2
-- University Grad - PhD & Postdoc
-- ⋅ x3
++ Internship - PhD
+- Research Intern - Self-Improving Agentic Systems and AI Research Agents
++ Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)
 ```
 
 ---
@@ -75,26 +80,17 @@ No line changes.
 ```
 
 ---
-### [https://caladan.xyz/careers/](https://caladan.xyz/careers/)
+### [https://www.qube-rt.com/careers?location=London&sector=&experience=Students%20and%20New%20Grads](https://www.qube-rt.com/careers?location=London&sector=&experience=Students%20and%20New%20Grads)
 
 **Line changes detected!**
 
 ```diff
-+ Exceptional people can add value at any time.
-+ People x2
-+ Recruiter
-+ Singapore
-+ View Details
-```
-
----
-### [https://careers.point72.com/?experience=internships&location=singapore;hong%20kong;sydney](https://careers.point72.com/?experience=internships&location=singapore;hong%20kong;sydney)
-
-**Line changes detected!**
-
-```diff
-+ Data Insights
-- Data Sourcing & Strategy
++ , x2
++ Hong Kong
++ London
++ Machine Learning Research Scientist
++ Paris
++ View opportunity
 ```
 
 ---
