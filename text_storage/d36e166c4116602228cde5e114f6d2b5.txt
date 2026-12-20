@@ -42,14 +42,27 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)
-London, UK
-AI Infrastructure
-AI Research
-Artificial Intelligence
-Infrastructure
-Research
-Internship - PhD
+Technical Program Manager Intern, Reality Labs — 2027
+Sunnyvale, CA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+AR/VR
+University Grad - Engineering, Tech & Design
+Technical Program Management
+Program Management
+Data Engineer Intern, Product Analytics (Summer 2027)
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Data & Analytics
+Internship - Engineering, Tech & Design
+Data Engineering
 Research Scientist Intern, Machine Perception for Input and Interaction (PhD)
 Redmond, WA
 ⋅
@@ -58,60 +71,6 @@ Menlo Park, CA
 Burlingame, CA
 AI Research
 Artificial Intelligence
-Software Engineer Intern, Systems and Infrastructure (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-Software Engineering
-Internship - Engineering, Tech & Design
-Internship - PhD
-Research
-Engineering
-Software Engineer Intern, Machine Learning (PhD)
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Software Engineering
-Engineering
-Software Engineering Intern
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Internship - Engineering, Tech & Design
-Engineering
-Data Scientist Intern, Product Analytics (Summer 2027)
-Menlo Park, CA
-⋅
-New York, NY
-Data & Analytics
-Internship - Engineering, Tech & Design
-Analytics
-Data Science
-Research Scientist Intern, AI & System Co-Design (PhD)
-Menlo Park, CA
-AI Research
-AI Infrastructure
-Artificial Intelligence
-Research
-Internship - PhD
-Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Research
-Machine Learning
 Research Scientist Intern, Feed Recommendations (PhD)
 Bellevue, WA
 ⋅
@@ -125,14 +84,70 @@ Research
 Software Engineering
 University Grad - PhD & Postdoc
 Engineering
-Research Scientist Intern, Meta Recommendation Systems - Core ML (PhD)
+Product Design Intern, Human Interface
+Seattle, WA
+⋅
+Burlingame, CA
+AR/VR
+Design & User Experience
+Facebook Reality Labs
+Internship - Engineering, Tech & Design
+3D Product Design
+Design
+Research Scientist Intern, FAIR - Multimodal Foundations (PhD)
 Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
-AI Research
+⋅
+Boston, MA
+⋅
+New York, NY
+⋅
++1 more
+University Grad - PhD & Postdoc
 Research
+Research Scientist Intern, AI Alignment
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Boston, MA
+⋅
+New York, NY
+⋅
++1 more
+AI Research
+University Grad - PhD & Postdoc
+Artificial Intelligence
+Research
+Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+AI Research
+Artificial Intelligence
+Research
+Machine Learning
+Software Engineering Intern
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Internship - Engineering, Tech & Design
+Engineering
 Page 1 of 8
 Job Search
 Technology Teams
