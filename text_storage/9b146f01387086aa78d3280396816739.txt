@@ -28,13 +28,11 @@ Chicago
 Senior Software Engineer, C++ (Algo)
 Chicago
 Senior Software Engineer, Cumberland/Options Data
-New York City
+London
 Senior Software Engineer, Cumberland/Options Data
 Chicago
 Senior Software Engineer, Cumberland/Options Data
-London
-Senior Software Engineer - FICC Options Execution (Crypto)
-London
+New York City
 Senior Software Engineer, Global Trading Operations (Clojure)
 Chicago, New York City
 Senior Software Engineer, Low Latency
@@ -72,9 +70,9 @@ Singapore
 Software Engineer (Commodities Data Team)
 London
 Software Engineer - Cumberland/Options Front Office Systems
-London
-Software Engineer - Cumberland/Options Front Office Systems
 New York City
+Software Engineer - Cumberland/Options Front Office Systems
+London
 Software Engineer - Cumberland/Options Front Office Systems
 Chicago
 Software Engineer, Research – Cumberland Systematic

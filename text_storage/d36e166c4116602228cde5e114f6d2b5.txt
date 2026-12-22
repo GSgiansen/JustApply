@@ -42,6 +42,58 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Burlingame, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Software Engineer Intern, Machine Learning (PhD)
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Software Engineering
+Engineering
+Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+AI Research Scientist Intern, Neural Interfaces(PhD)
+Burlingame, CA
+⋅
+New York, NY
+⋅
+Seattle, WA
+AI Research
+Artificial Intelligence
+Software Engineering Intern
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Internship - Engineering, Tech & Design
+Engineering
+Research Scientist Intern, Generative AI & 3D Generation (PhD)
+Seattle, WA
+⋅
+Burlingame, CA
+Artificial Intelligence
+AI Research
 Technical Program Manager Intern, Reality Labs — 2027
 Sunnyvale, CA
 ⋅
@@ -83,70 +135,6 @@ Internship - PhD
 Research
 Software Engineering
 University Grad - PhD & Postdoc
-Engineering
-Product Design Intern, Human Interface
-Seattle, WA
-⋅
-Burlingame, CA
-AR/VR
-Design & User Experience
-Facebook Reality Labs
-Internship - Engineering, Tech & Design
-3D Product Design
-Design
-Research Scientist Intern, FAIR - Multimodal Foundations (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-New York, NY
-⋅
-+1 more
-University Grad - PhD & Postdoc
-Research
-Research Scientist Intern, AI Alignment
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-New York, NY
-⋅
-+1 more
-AI Research
-University Grad - PhD & Postdoc
-Artificial Intelligence
-Research
-Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)
-Menlo Park, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
-Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Research
-Machine Learning
-Software Engineering Intern
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Internship - Engineering, Tech & Design
 Engineering
 Page 1 of 8
 Job Search
