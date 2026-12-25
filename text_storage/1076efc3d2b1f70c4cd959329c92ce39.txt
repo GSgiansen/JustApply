@@ -256,7 +256,29 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-7 Open Roles
+10 Open Roles
+ROLE
+Quantitative Researcher Intern
+FOCUS
+Systematic Investing
+LOCATION
+Singapore
+ROLE
+Quantitative Researcher Intern
+FOCUS
+Systematic Investing
+LOCATION
+Singapore
+ROLE
+Quantitative Researcher Intern
+FOCUS
+Systematic Investing
+LOCATION
+London
+|
+Hong Kong
+|
+Paris
 ROLE
 2027 Asia Economist Intern
 FOCUS
