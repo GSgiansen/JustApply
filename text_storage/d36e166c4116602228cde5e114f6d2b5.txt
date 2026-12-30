@@ -41,16 +41,44 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Software Engineering Intern
+Research Scientist Intern, Meta Recommendation Systems (PhD)
+Menlo Park, CA
+AI Research
+Research
+Research Scientist Intern, Ads Recommendations (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Research
+Machine Learning
+Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Burlingame, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Research Scientist Intern, AI Alignment
 Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
+Boston, MA
+⋅
 New York, NY
-Internship - Engineering, Tech & Design
-Engineering
+⋅
++1 more
+AI Research
+University Grad - PhD & Postdoc
+Artificial Intelligence
+Research
 Software Engineer Intern, Machine Learning (PhD)
 Sunnyvale, CA
 ⋅
@@ -63,65 +91,49 @@ Seattle, WA
 New York, NY
 Software Engineering
 Engineering
-Data Engineer Intern, Product Analytics (Summer 2027)
+Research Scientist Intern, Agents (PhD)
+Menlo Park, CA
+AI Research
+Artificial Intelligence
+Data Scientist Intern, Product Analytics (Summer 2027)
+Menlo Park, CA
+⋅
+New York, NY
+Data & Analytics
+Internship - Engineering, Tech & Design
+Analytics
+Data Science
+Software Engineering Intern
+Bellevue, WA
+⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
 New York, NY
-Data & Analytics
 Internship - Engineering, Tech & Design
-Data Engineering
-Enterprise Security Engineer, Intern (Summer 2027)
+Engineering
+Research Scientist Intern, AI Research - Speech & Audio (PhD)
 Menlo Park, CA
 ⋅
-New York, NY
-Security
-Internship - Engineering, Tech & Design
-Technical Security
-Research Scientist Intern PhD, PAR Safety Evals and Red Teaming
-Bellevue, WA
-⋅
-Menlo Park, CA
+Seattle, WA
 ⋅
 New York, NY
-Internship - PhD
-Research
-Research Scientist Intern, Ranking & Recommendations (PhD)
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-AI Infrastructure
+Artificial Intelligence
 AI Research
 Generative AI
-Artificial Intelligence
-Machine Learning
-Research
-Research Scientist Intern, Agents (PhD)
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Research Scientist Intern - Multimodal Interaction and Generation (PhD)
-Singapore
-AI Research
 Internship - PhD
-University Grad - PhD & Postdoc
-Artificial Intelligence
-Machine Learning
-Research Scientist Intern, AI Core Machine Learning (PhD)
+Research
+Engineering
+Research Scientist Intern, AI Research - Speech & Audio (PhD)
 London, UK
 AI Research
 Artificial Intelligence
+Generative AI
+Internship - PhD
 Research
-Machine Learning
-Research Scientist Intern - Multimodal Agentic Post-Training (PhD)
-Menlo Park, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
+University Grad - PhD & Postdoc
+Engineering
 Page 1 of 8
 Job search
 AI opportunities
