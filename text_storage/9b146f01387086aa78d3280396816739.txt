@@ -22,17 +22,17 @@ Singapore
 Senior Software Engineer
 Tel Aviv
 Senior Software Engineer - AI Platforms
-Montréal
-Senior Software Engineer - AI Platforms
 Chicago
+Senior Software Engineer - AI Platforms
+Montréal
 Senior Software Engineer, C++ (Algo)
 Chicago
 Senior Software Engineer, Cumberland/Options Data
-London
+New York City
 Senior Software Engineer, Cumberland/Options Data
 Chicago
 Senior Software Engineer, Cumberland/Options Data
-New York City
+London
 Senior Software Engineer, Global Trading Operations (Clojure)
 Chicago, New York City
 Senior Software Engineer, Low Latency
