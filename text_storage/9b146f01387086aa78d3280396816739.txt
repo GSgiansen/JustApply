@@ -48,7 +48,7 @@ London
 Senior Software Engineer, Trading Team
 London, Singapore
 Senior Software Engineer, Treasury (Java/Ruby/Python)
-Chicago, New York City
+London
 Senior Software Engineer, Unified Platform - Platform Services
 London
 Senior Software Engineer - Unified Platform - Pricing & Derived Data
@@ -108,7 +108,7 @@ DRW Canada
 FR
 EN
 ©
-2026
+2027
 DRW Holdings, LLC. All Rights Reserved.
 Privacy Policy
 We use cookies (or similar) to measure the performance of our Website and to enhance your experience on our Website. By clicking 'Accept' and continuing to use this Website, you agree to the use of these cookies. For more information and to learn how you can change your cookie settings, please see our

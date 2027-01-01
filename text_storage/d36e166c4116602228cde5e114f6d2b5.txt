@@ -41,6 +41,73 @@ Seattle, WA
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Software Engineering Intern
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Internship - Engineering, Tech & Design
+Engineering
+Software Engineer Intern, Machine Learning (PhD)
+Singapore
+Internship - PhD
+Software Engineering
+Engineering
+Machine Learning
+Research Scientist Intern, Central Applied Science (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+Research
+Research Scientist Intern - Multimodal Agentic Post-Training (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Structural Design Engineer - FEA (Intern)
+Sunnyvale, CA
+⋅
+Redmond, WA
+⋅
+Seattle, WA
+AR/VR
+Facebook Reality Labs
+Internship - Engineering, Tech & Design
+Engineering
+Hardware
+Research Scientist Intern, Generative AI & 3D Generation (PhD)
+Seattle, WA
+⋅
+Burlingame, CA
+Artificial Intelligence
+AI Research
+Research Scientist Intern, Video Recommendations (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+AI Infrastructure
+AI Research
+Artificial Intelligence
+Infrastructure
+Internship - PhD
+Research
+Software Engineering
+University Grad - PhD & Postdoc
+Engineering
+Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Burlingame, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
 Research Scientist Intern, Meta Recommendation Systems (PhD)
 Menlo Park, CA
 AI Research
@@ -53,87 +120,6 @@ AI Research
 Artificial Intelligence
 Research
 Machine Learning
-Research Scientist Intern, Smart Glasses in Wearables AI (PhD)
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Burlingame, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
-Research Scientist Intern, AI Alignment
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-New York, NY
-⋅
-+1 more
-AI Research
-University Grad - PhD & Postdoc
-Artificial Intelligence
-Research
-Software Engineer Intern, Machine Learning (PhD)
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Software Engineering
-Engineering
-Research Scientist Intern, Agents (PhD)
-Menlo Park, CA
-AI Research
-Artificial Intelligence
-Data Scientist Intern, Product Analytics (Summer 2027)
-Menlo Park, CA
-⋅
-New York, NY
-Data & Analytics
-Internship - Engineering, Tech & Design
-Analytics
-Data Science
-Software Engineering Intern
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Internship - Engineering, Tech & Design
-Engineering
-Research Scientist Intern, AI Research - Speech & Audio (PhD)
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Artificial Intelligence
-AI Research
-Generative AI
-Internship - PhD
-Research
-Engineering
-Research Scientist Intern, AI Research - Speech & Audio (PhD)
-London, UK
-AI Research
-Artificial Intelligence
-Generative AI
-Internship - PhD
-Research
-University Grad - PhD & Postdoc
-Engineering
 Page 1 of 8
 Job search
 AI opportunities
